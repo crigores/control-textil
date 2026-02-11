@@ -10,11 +10,11 @@ import {
   ArrowRight,
   Clock,
 } from 'lucide-react'
-import type { Order } from '@/types'
-import { StatusBadge } from '@/components/StatusBadge'
-import { OrderStatusFlow } from '@/components/OrderStatusFlow'
-import { FABRIC_TYPES, WAREHOUSES } from '@/utils/constants'
-import { formatShortDate, daysUntilDelivery, cn, formatSizesSummary, getTotalUnits } from '@/utils/helpers'
+import type { Order } from '../types'
+import { StatusBadge } from '../components/StatusBadge'
+import { OrderStatusFlow } from '../components/OrderStatusFlow'
+import { FABRIC_TYPES, WAREHOUSES } from '../utils/constants'
+import { formatShortDate, daysUntilDelivery, cn, formatSizesSummary, getTotalUnits } from '../utils/helpers'
 
 interface OrderCardProps {
   order: Order

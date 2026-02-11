@@ -3,9 +3,9 @@
 import React from "react"
 
 import { useState, useCallback, useRef, useMemo, type FormEvent } from 'react'
-import type { OrderFormData, SizeQuantity } from '@/types'
-import { FABRIC_TYPES, ORDER_STATUSES, WAREHOUSES, SIZES } from '@/utils/constants'
-import { getTodayISO, getTotalUnits } from '@/utils/helpers'
+import type { OrderFormData, SizeQuantity } from '../types'
+import { FABRIC_TYPES, ORDER_STATUSES, WAREHOUSES, SIZES } from '../utils/constants'
+import { getTodayISO, getTotalUnits } from '../utils/helpers'
 import { Plus, Trash2 } from 'lucide-react'
 
 interface OrderFormProps {

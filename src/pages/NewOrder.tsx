@@ -3,9 +3,9 @@
 import { useCallback } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
-import type { OrderFormData } from '@/types'
-import { useOrderActions } from '@/hooks/useOrders'
-import { OrderForm } from '@/components/OrderForm'
+import type { OrderFormData } from '../types'
+import { useOrderActions } from '../hooks/useOrders'
+import { OrderForm } from '../components/OrderForm'
 
 /**
  * Página para crear una nueva orden.

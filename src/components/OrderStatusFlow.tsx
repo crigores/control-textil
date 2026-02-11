@@ -11,14 +11,14 @@ import {
   RotateCcw,
   Clock,
 } from 'lucide-react'
-import type { Order, OrderStatus } from '@/types'
+import type { Order, OrderStatus } from '../types'
 import {
   ORDER_STATUSES,
   STATUS_TRANSITIONS,
   STATUS_ACTION_LABELS,
-} from '@/utils/constants'
-import { useOrderActions } from '@/hooks/useOrders'
-import { cn } from '@/utils/helpers'
+} from '../utils/constants'
+import { useOrderActions } from '../hooks/useOrders'
+import { cn } from '../utils/helpers'
 
 // ============================================================
 // Mapa de iconos por estado - definido fuera del componente

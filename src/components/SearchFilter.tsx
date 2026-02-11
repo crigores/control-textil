@@ -4,9 +4,9 @@ import React from "react"
 
 import { memo, useCallback, useRef } from 'react'
 import { Search, X, SlidersHorizontal } from 'lucide-react'
-import type { OrderFilters } from '@/types'
-import { FABRIC_TYPES, ORDER_STATUSES, WAREHOUSES } from '@/utils/constants'
-import { cn } from '@/utils/helpers'
+import type { OrderFilters } from '../types'
+import { FABRIC_TYPES, ORDER_STATUSES, WAREHOUSES } from '../utils/constants'
+import { cn } from '../utils/helpers'
 
 interface SearchFilterProps {
   filters: OrderFilters

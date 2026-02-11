@@ -1,7 +1,7 @@
 'use client';
 
 import { useContext } from 'react'
-import { OrderStateContext, OrderDispatchContext } from '@/context/OrderContext'
+import { OrderStateContext, OrderDispatchContext } from '../context/OrderContext'
 
 /**
  * Hook para acceder al estado de las órdenes.

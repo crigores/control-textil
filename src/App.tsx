@@ -1,10 +1,10 @@
 import { Routes, Route, Navigate } from 'react-router-dom'
-import { Layout } from '@/components/Layout'
-import { Dashboard } from '@/pages/Dashboard'
-import { OrderList } from '@/pages/OrderList'
-import { NewOrder } from '@/pages/NewOrder'
-import { EditOrder } from '@/pages/EditOrder'
-import { OrderDetail } from '@/pages/OrderDetail'
+import { Layout } from './components/Layout'
+import { Dashboard } from './pages/Dashboard'
+import { OrderList } from './pages/OrderList'
+import { NewOrder } from './pages/NewOrder'
+import { EditOrder } from './pages/EditOrder'
+import { OrderDetail } from './pages/OrderDetail'
 
 /**
  * Componente raíz de la aplicación.

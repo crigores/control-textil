@@ -20,13 +20,13 @@ import {
   AlertCircle,
   FileText,
 } from 'lucide-react'
-import { useOrderState, useOrderActions } from '@/hooks/useOrders'
-import { StatusBadge } from '@/components/StatusBadge'
-import { OrderStatusFlow } from '@/components/OrderStatusFlow'
-import { ConfirmDialog } from '@/components/ConfirmDialog'
-import { EmptyState } from '@/components/EmptyState'
-import { FABRIC_TYPES, WAREHOUSES } from '@/utils/constants'
-import { formatDate, daysUntilDelivery, cn, getTotalUnits } from '@/utils/helpers'
+import { useOrderState, useOrderActions } from '../hooks/useOrders'
+import { StatusBadge } from '../components/StatusBadge'
+import { OrderStatusFlow } from '../components/OrderStatusFlow'
+import { ConfirmDialog } from '../components/ConfirmDialog'
+import { EmptyState } from '../components/EmptyState'
+import { FABRIC_TYPES, WAREHOUSES } from '../utils/constants'
+import { formatDate, daysUntilDelivery, cn, getTotalUnits } from '../utils/helpers'
 
 /**
  * Página de detalle de una orden.

@@ -10,3 +10,7 @@ node_modules/
 .next/
 .env*.local
 .DS_Store
+
+/dist/
+/dist_electron/
+package-lock.json

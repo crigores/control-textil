@@ -1,4 +1,4 @@
-import type { FabricType, OrderStatus, WarehouseLocation, Size } from '@/types'
+import type { FabricType, OrderStatus, WarehouseLocation, Size } from '../types'
 
 // ============================================================
 // Constantes de la aplicación

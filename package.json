@@ -2,11 +2,35 @@
   "name": "sublimacion-orders",
   "private": true,
   "version": "1.0.0",
+  "author": "Rigores C.",
   "type": "module",
+  "main": "src/electron/main.js",
   "scripts": {
-    "dev": "vite",
+    "dev:react": "vite",
+    "dev:electron": "electron .",
     "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "electron:build": "npm run build && electron-builder"
+  },
+  "build": {
+    "appId": "SubliControl.app",
+    "productName": "SubliControl",
+    "directories": {
+      "output": "dist_electron",
+      "buildResources": "public"
+    },
+    "files": [
+      "dist/**/*",
+      "src/electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "public/ico.png",
+      "target": "nsis"
+    },
+    "mac": {
+      "target": "dmg"
+    }
   },
   "dependencies": {
     "lucide-react": "^0.544.0",
@@ -19,6 +43,8 @@
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.20",
+    "electron": "^40.3.0",
+    "electron-builder": "^26.7.0",
     "postcss": "^8.5.1",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.7.3",

@@ -1,7 +1,7 @@
 import { memo } from 'react'
-import type { OrderStatus } from '@/types'
-import { ORDER_STATUSES } from '@/utils/constants'
-import { cn } from '@/utils/helpers'
+import type { OrderStatus } from '../types'
+import { ORDER_STATUSES } from '../utils/constants'
+import { cn } from '../utils/helpers'
 
 interface StatusBadgeProps {
   status: OrderStatus

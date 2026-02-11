@@ -12,12 +12,12 @@ import {
   TrendingUp,
   MapPin,
 } from 'lucide-react'
-import { useOrderState } from '@/hooks/useOrders'
-import { StatsCard } from '@/components/StatsCard'
-import { OrderCard } from '@/components/OrderCard'
-import { EmptyState } from '@/components/EmptyState'
-import { WAREHOUSES, ORDER_STATUSES } from '@/utils/constants'
-import { daysUntilDelivery } from '@/utils/helpers'
+import { useOrderState } from '../hooks/useOrders'
+import { StatsCard } from '../components/StatsCard'
+import { OrderCard } from '../components/OrderCard'
+import { EmptyState } from '../components/EmptyState'
+import { WAREHOUSES, ORDER_STATUSES } from '../utils/constants'
+import { daysUntilDelivery } from '../utils/helpers'
 
 /**
  * Dashboard principal con estadísticas y órdenes recientes.

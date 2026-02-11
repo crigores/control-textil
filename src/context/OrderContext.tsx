@@ -8,10 +8,10 @@ import {
   useEffect,
   type ReactNode,
 } from 'react'
-import type { Order, OrderAction, OrderState, OrderFormData, OrderStatus } from '@/types'
-import { useLocalStorage } from '@/hooks/useLocalStorage'
-import { generateId } from '@/utils/helpers'
-import { STORAGE_KEY, STATUS_TRANSITIONS } from '@/utils/constants'
+import type { Order, OrderAction, OrderState, OrderFormData, OrderStatus } from '../types'
+import { useLocalStorage } from '../hooks/useLocalStorage'
+import { generateId } from '../utils/helpers'
+import { STORAGE_KEY, STATUS_TRANSITIONS } from '../utils/constants'
 
 // ============================================================
 // Buena práctica: Separar contextos de Estado y Dispatch

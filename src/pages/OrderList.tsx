@@ -3,13 +3,13 @@
 import { useState, useMemo, useCallback } from 'react'
 import { Link } from 'react-router-dom'
 import { PlusCircle, ClipboardList } from 'lucide-react'
-import type { OrderFilters } from '@/types'
-import { useOrderState } from '@/hooks/useOrders'
-import { useDebounce } from '@/hooks/useDebounce'
-import { DEFAULT_FILTERS } from '@/utils/constants'
-import { OrderCard } from '@/components/OrderCard'
-import { SearchFilter } from '@/components/SearchFilter'
-import { EmptyState } from '@/components/EmptyState'
+import type { OrderFilters } from '../types'
+import { useOrderState } from '../hooks/useOrders'
+import { useDebounce } from '../hooks/useDebounce'
+import { DEFAULT_FILTERS } from '../utils/constants'
+import { OrderCard } from '../components/OrderCard'
+import { SearchFilter } from '../components/SearchFilter'
+import { EmptyState } from '../components/EmptyState'
 
 /**
  * Página de lista de órdenes con búsqueda y filtros.

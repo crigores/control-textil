@@ -9,7 +9,7 @@ import {
   Shirt,
   X,
 } from "lucide-react";
-import { cn } from "@/utils/helpers";
+import { cn } from "../utils/helpers";
 
 interface SidebarProps {
   isOpen: boolean;

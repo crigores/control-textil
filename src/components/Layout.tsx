@@ -3,7 +3,7 @@
 import { useState, useCallback } from 'react'
 import { Outlet } from 'react-router-dom'
 import { Menu } from 'lucide-react'
-import { Sidebar } from '@/components/Sidebar'
+import { Sidebar } from '../components/Sidebar'
 
 /**
  * Layout principal de la aplicación.

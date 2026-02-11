@@ -3,10 +3,10 @@
 import { useCallback } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { ArrowLeft, AlertCircle } from 'lucide-react'
-import type { OrderFormData } from '@/types'
-import { useOrderActions, useOrderState } from '@/hooks/useOrders'
-import { OrderForm } from '@/components/OrderForm'
-import { EmptyState } from '@/components/EmptyState'
+import type { OrderFormData } from '../types'
+import { useOrderActions, useOrderState } from '../hooks/useOrders'
+import { OrderForm } from '../components/OrderForm'
+import { EmptyState } from '../components/EmptyState'
 
 /**
  * Página para editar una orden existente.

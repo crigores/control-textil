@@ -1,5 +1,5 @@
 import { memo, type ReactNode } from 'react'
-import { cn } from '@/utils/helpers'
+import { cn } from '../utils/helpers'
 
 interface StatsCardProps {
   title: string
